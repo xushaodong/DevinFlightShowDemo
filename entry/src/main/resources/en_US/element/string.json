@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "FlightViz - Civil Aviation Flight Data Visualization"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "FlightViz Entry Ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "FlightViz"
+    }
+  ]
+}

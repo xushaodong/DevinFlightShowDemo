@@ -1,0 +1,20 @@
+# Build output
+/build
+/entry/build
+/entry/.preview
+
+# IDE
+/.idea
+*.iml
+
+# Node modules
+/node_modules
+/entry/node_modules
+/oh_modules
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local configuration
+/local.properties

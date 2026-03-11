@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "FlightViz - 民航飞行数据可视化大屏应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "FlightViz Entry Ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "FlightViz"
+    }
+  ]
+}
